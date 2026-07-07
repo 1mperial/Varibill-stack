@@ -1,0 +1,6 @@
+@VaribillApp.API_HostAddress = http://localhost:5190
+
+GET {{VaribillApp.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
