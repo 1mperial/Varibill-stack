@@ -102,9 +102,3 @@ public async Task<ActionResult<IEnumerable<Product>>> GetProducts()
         .ToListAsync();
 }
 ```
-
-### 2. Premium Light Mode UX
-The frontend dashboard features:
-* Real-time product search and category filtering.
-* Visual statistics cards calculating total inventory count, category count, and average price in South African Rands (ZAR/R).
-* Clean modal drawer interfaces for CRUD actions.
